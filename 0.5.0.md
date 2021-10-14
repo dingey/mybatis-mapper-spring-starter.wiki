@@ -5,7 +5,7 @@
 <dependency>
     <groupId>com.github.dingey</groupId>
     <artifactId>mybatis-mapper-spring-starter</artifactId>
-    <version>0.3.1</version>
+    <version>0.5.0</version>
 </dependency>
 ```
 
